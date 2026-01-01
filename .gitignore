@@ -1,0 +1,18 @@
+# folders
+static/
+config/
+
+# python
+__pycache__/
+*.pyc
+
+# virtual env
+venv/
+.env
+
+# model / data besar
+*.pt
+*.onnx
+*.h5
+data/
+runs/
